@@ -10,6 +10,8 @@ Just an assortment of **Cats** for your viewing pleasure [linked texts](https://
 
 ![images](https://www.rd.com/wp-content/uploads/2021/04/GettyImages-10100201-scaled.jpg)
 
+![images](https://64.media.tumblr.com/083d094ccf55ccafe7abca3ace05e961/4dff1b189fb389ff-fe/s1280x1920/793935c97dcc6f1de3da8fb0023fbd630a15dd2a.jpg)
+
 ## Adopt a Cat!
 - [Resource 1](https://www.petfinder.com/pet-adoption/cat-adoption/)
 - [Resource 2](https://www.seattleareafelinerescue.org/adopt/)
